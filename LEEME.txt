@@ -1,0 +1,25 @@
+# Crujipapas — sitio web
+
+Sitio estático adaptable a celular, creado con HTML, CSS y JavaScript.
+
+## Archivos
+- `index.html`: contenido y enlaces.
+- `styles.css`: diseño visual.
+- `script.js`: menú móvil y año automático.
+
+## Publicar gratis con GitHub Pages
+1. Crea/inicia sesión en https://github.com/.
+2. Crea un repositorio público llamado `crujipapas`.
+3. Sube los tres archivos de esta carpeta a la raíz del repositorio.
+4. En el repositorio abre **Settings → Pages**.
+5. En **Build and deployment**, selecciona **Deploy from a branch**.
+6. Selecciona la rama `main` y la carpeta `/ (root)`, y guarda.
+7. GitHub mostrará la dirección pública del sitio. Ábrela para comprobar que carga.
+
+Después de publicar, se puede generar el QR definitivo con esa dirección. Si cambias precios o información, basta con editar `index.html` y volver a subirlo; el QR no cambia.
+
+## Pendiente opcional
+El diseño usa un logotipo tipográfico temporal. Se puede sustituir por el logotipo oficial de Crujipapas cuando se comparta el archivo original independiente (preferentemente PNG transparente).
+
+
+Logotipo oficial: `logo-crujipapas.jpg`, integrado en el encabezado y pie de página.
